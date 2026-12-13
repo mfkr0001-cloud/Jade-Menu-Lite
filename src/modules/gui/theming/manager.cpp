@@ -17,7 +17,7 @@ namespace eclipse::gui {
 
     int getDefaultThemeIndex(std::vector<ThemeMeta> const& themes) {
         #if defined(GEODE_IS_DESKTOP) || defined(GEODE_IS_ANDROID)
-        static auto defaultPath = geode::Mod::get()->getResourcesDir() / "Themes" / "megaoverlay.json";
+        static auto defaultPath = geode::Mod::get()->getResourcesDir() / "Themes" / "emerald-lite.json";
         #else
         static auto defaultPath = geode::Mod::get()->getResourcesDir() / "Themes" / "catppuccinmacchiato.json";
         #endif
@@ -59,9 +59,9 @@ namespace eclipse::gui {
         #endif
 
 #ifdef GEODE_IS_ANDROID
-        m_componentTheme = imgui::ComponentTheme::MegaOverlay;
+        m_componentTheme = imgui::ComponentTheme::Emerald;
 #else
-        m_componentTheme = imgui::ComponentTheme::MegaHack;
+        m_componentTheme = imgui::ComponentTheme::Emerald;
 #endif
         m_schemaVersion = THEME_SCHEMA_VERSION;
 
