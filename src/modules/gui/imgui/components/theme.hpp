@@ -37,6 +37,7 @@ namespace eclipse::gui::imgui {
         MegaOverlay, /// GDMegaOverlay style
         Gruvbox,     /// Gruvbox style from OpenHack
         OpenHack,    /// Classic OpenHack style
+        Emerald,     /// Emerald Lite rounded-card style
     };
 
     class Theme {

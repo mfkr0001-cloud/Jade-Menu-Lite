@@ -57,7 +57,7 @@ std::pair<std::optional<std::string>, float> truncateString(std::string_view str
 namespace eclipse::gui::imgui {
 
     std::vector<std::string> THEME_NAMES = {
-        "ImGui", "MegaHack", "MegaOverlay", "Gruvbox", "OpenHack"
+        "ImGui", "MegaHack", "MegaOverlay", "Gruvbox", "OpenHack", "Emerald Lite"
     };
 
     void Theme::visit(Component* component) const {
