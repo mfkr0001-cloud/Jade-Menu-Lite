@@ -1,0 +1,53 @@
+{
+  "details": {
+    "author": "mfkr0001",
+    "name": "Emerald Lite",
+    "description": "A dark emerald interface with rounded touch-friendly feature cards.",
+    "layout": 0,
+    "renderer": 0,
+    "schema": 1,
+    "style": 5
+  },
+  "other": {
+    "borderSize": 0.7,
+    "font": "Rubik",
+    "fontSize": 17.0,
+    "framePadding": 7.0,
+    "frameRounding": 9.0,
+    "horizontalInnerSpacing": 8.0,
+    "horizontalSpacing": 10.0,
+    "indentSpacing": 22.0,
+    "uiScale": 1.0,
+    "verticalInnerSpacing": 6.0,
+    "verticalSpacing": 7.0,
+    "windowMargin": 5.0,
+    "windowPadding": 13.0,
+    "windowRounding": 13.0
+  },
+  "blur": {
+    "blurEnabled": true,
+    "blurSpeed": 0.3,
+    "blurRadius": 1.0
+  },
+  "colors": {
+    "backgroundColor": "111E20C4",
+    "borderColor": "426A61B0",
+    "buttonActivatedColor": "20B996FF",
+    "buttonActiveForeground": "F2FFFAFF",
+    "buttonBackgroundColor": "159879FF",
+    "buttonDisabledColor": "2A3E3DFF",
+    "buttonDisabledForeground": "839A94FF",
+    "buttonForegroundColor": "F2FFFAFF",
+    "buttonHoveredColor": "25B996FF",
+    "buttonHoveredForeground": "FFFFFFFF",
+    "checkboxBackgroundColor": "1C3432C8",
+    "checkboxCheckmarkColor": "4AE0B5FF",
+    "checkboxForegroundColor": "E1F5EFFF",
+    "disabledColor": "829A94FF",
+    "foregroundColor": "E8F7F2FF",
+    "searchedColor": "73FFD0FF",
+    "frameBackground": "1A2D2DC8",
+    "titleBackgroundColor": "0C5F50F5",
+    "titleForegroundColor": "F4FFFBFF"
+  }
+}
