@@ -18,6 +18,7 @@ namespace eclipse::gui::imgui {
 
         std::vector<Tab> m_tabs;
         unsigned int m_selectedTab = 0;
+        std::string m_searchQuery;
     };
 
 }

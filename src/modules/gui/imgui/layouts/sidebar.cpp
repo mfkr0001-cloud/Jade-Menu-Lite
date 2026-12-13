@@ -60,7 +60,7 @@ namespace eclipse::gui::imgui {
             ImGui::SameLine();
 
             ImGui::SetCursorPosY(11);
-            ImGui::TextUnformatted("Eclipse Menu");
+            ImGui::TextUnformatted("Emerald Lite");
 
             ImGui::EndChild();
 
