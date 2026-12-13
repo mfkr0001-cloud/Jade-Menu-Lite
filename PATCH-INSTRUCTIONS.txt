@@ -1,0 +1,17 @@
+Emerald Lite — replacement pack
+
+Copy the files into the repository root, preserving paths, and replace existing files.
+
+Files to replace:
+- mod.json
+- README.md
+- about.md
+- logo.png
+- resources/ECLIPSE-android.png (the filename is intentionally unchanged because mod.json references it)
+
+Manager theme fix:
+- Apply manager.cpp.patch to src/modules/gui/theming/manager.cpp.
+- The patch adds emerald-lite.json to the explicit built-in theme list, so it is included in the stable theme list and the default theme index resolves to the Emerald Lite preset.
+- This is provided as a minimal patch rather than a full manager.cpp replacement to avoid overwriting other current source changes in your GitHub repository.
+
+The archive does not contain a compiled .geode file. Run GitHub Actions after applying it.

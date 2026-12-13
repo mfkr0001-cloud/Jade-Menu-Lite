@@ -10,9 +10,8 @@
 	"id": "mfkr0001.emerald-lite",
 	"name": "Emerald Lite",
 	"links": {
-		"homepage": "https://eclipse.menu",
-		"source": "https://github.com/EclipseMenu/EclipseMenu",
-		"community": "https://discord.gg/NnpwFRDMND"
+		"homepage": "https://github.com/mfkr0001-cloud/Jade-Menu-Lite",
+		"source": "https://github.com/mfkr0001-cloud/Jade-Menu-Lite"
 	},
 	"api": {
 		"include": [
@@ -27,13 +26,7 @@
 		"interface"
 	],
 	"developers": [
-		"mfkr0001",
-		"Eclipse Team",
-		"ninXout",
-		"prevter",
-		"maxnu",
-		"Firee",
-		"SpaghettDev"
+		"mfkr0001"
 	],
 	"description": "An independent emerald-themed Geometry Dash menu based on Eclipse Menu, with responsive mobile and desktop layouts.",
 	"early-load": true,
@@ -85,7 +78,7 @@
 		"menu-keybind": {
 			"type": "custom:keybind",
 			"name": "Menu Keybind",
-			"description": "The keybind to open the Eclipse menu.",
+			"description": "Keyboard shortcut for opening and closing the menu on desktop.",
 			"platforms": [
 				"win",
 				"mac"

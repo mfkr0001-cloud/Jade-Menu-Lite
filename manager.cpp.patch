@@ -1,0 +1,11 @@
+--- a/src/modules/gui/theming/manager.cpp
++++ b/src/modules/gui/theming/manager.cpp
+@@ -360,7 +360,8 @@
+         static constexpr char const* BUILT_IN_THEMES[] = {
++            "emerald-lite.json",
+             "catppuccinmacchiato.json",
+             "gruvbox.json",
+             "megahack.json",
+             "megaoverlay.json",
+             "openhack.json"
+         };
