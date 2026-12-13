@@ -6,9 +6,9 @@
 		"android": "2.2091",
 		"ios": "2.2091"
 	},
-	"version": "v1.10.4",
-	"id": "eclipse.eclipse-menu",
-	"name": "Eclipse",
+	"version": "v1.0.0",
+	"id": "mfkr0001.emerald-lite",
+	"name": "Emerald Lite",
 	"links": {
 		"homepage": "https://eclipse.menu",
 		"source": "https://github.com/EclipseMenu/EclipseMenu",
@@ -27,6 +27,7 @@
 		"interface"
 	],
 	"developers": [
+		"mfkr0001",
 		"Eclipse Team",
 		"ninXout",
 		"prevter",
@@ -34,7 +35,7 @@
 		"Firee",
 		"SpaghettDev"
 	],
-	"description": "A next-generation mod menu for Geometry Dash.",
+	"description": "An independent emerald-themed Geometry Dash menu based on Eclipse Menu, with responsive mobile and desktop layouts.",
 	"early-load": true,
 	"resources": {
 		"files": [
@@ -92,7 +93,7 @@
 		},
 		"menu-style": {
 			"name": "Menu Style",
-			"description": "Choose the style of the Eclipse menu.",
+			"description": "Choose the desktop menu renderer.",
 			"type": "string",
 			"one-of": [
 				"ImGui",
@@ -112,14 +113,14 @@
 		},
 		"android-menu-style": {
 			"name": "Menu View",
-			"description": "Choose between the PC-style and Mobile-style Eclipse menu.",
+			"description": "Switch between the desktop-column and mobile-panel layouts.",
 			"type": "string",
 			"one-of": [
 				"PC View",
 				"Mobile View"
 			],
 			"default": {
-				"android": "PC View"
+				"android": "Mobile View"
 			},
 			"platforms": [
 				"android"
@@ -127,7 +128,7 @@
 		},
 		"android-pc-menu-style": {
 			"name": "PC View Style",
-			"description": "Choose the layout used in PC View.",
+			"description": "Choose the layout used in Emerald Lite PC View.",
 			"type": "string",
 			"one-of": [
 				"Tabbed",
@@ -144,7 +145,7 @@
 		},
 		"android-mobile-menu-style": {
 			"name": "Mobile View Style",
-			"description": "Choose the layout used in Mobile View.",
+			"description": "Choose the layout used in Emerald Lite Mobile View.",
 			"type": "string",
 			"one-of": [
 				"Tabbed",
@@ -153,7 +154,7 @@
 				"Cocos UI"
 			],
 			"default": {
-				"android": "Cocos UI"
+				"android": "Panel"
 			},
 			"platforms": [
 				"android"
