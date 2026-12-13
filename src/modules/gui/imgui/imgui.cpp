@@ -19,6 +19,7 @@
 #include "components/megahack/megahack.hpp"
 #include "components/megaoverlay/megaoverlay.hpp"
 #include "components/openhack/openhack.hpp"
+#include "components/emerald/emerald.hpp"
 #include "layouts/panel.hpp"
 #include "layouts/sidebar.hpp"
 #include "layouts/tabbed.hpp"
@@ -381,10 +382,11 @@ namespace eclipse::gui::imgui {
         #endif
 
 #ifdef GEODE_IS_ANDROID
-        // Keep a dedicated close control above the PC View windows. This is
-        // drawn last so the menu cannot cover it on small phone screens.
+        // Panel View draws its own close button in the header. Keep the floating
+        // close control for Tabbed / Sidebar PC-style layouts.
         bool closeMenu = false;
-        if (m_isOpened) {
+        bool const hasInlineClose = m_layout && m_layout->getMode() == LayoutMode::Panel;
+        if (m_isOpened && !hasInlineClose) {
             auto const displaySize = ImGui::GetIO().DisplaySize;
             auto const buttonSize = 44.f * scale;
             auto const margin = 8.f * scale;
@@ -484,6 +486,9 @@ namespace eclipse::gui::imgui {
                 break;
             case ComponentTheme::OpenHack:
                 m_theme = &themes::OPENHACK_THEME;
+                break;
+            case ComponentTheme::Emerald:
+                m_theme = &themes::EMERALD_THEME;
                 break;
         }
         if (s_initialized) m_theme->init();
