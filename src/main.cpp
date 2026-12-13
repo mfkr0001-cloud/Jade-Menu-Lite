@@ -423,12 +423,12 @@ $on_mod(Loaded) {
         // new renderer instead of leaving the player with a closed menu.
         const bool menuWasOpen = gui::Engine::get().isToggled();
 
-        // Keep the existing first-launch PC preset, but do not let a theme preset
+        // Keep the first-launch PC preset, but do not let a theme preset
         // override the independently selected PC / Mobile menu layout.
         if (pcView) {
             const bool firstPcStyleLaunch = !config::get<bool>("interface.pc-style-preset-initialized", false);
             if (firstPcStyleLaunch) {
-                auto presetPath = mod->getResourcesDir() / "Themes" / "megaoverlay.json";
+                auto presetPath = mod->getResourcesDir() / "Themes" / "emerald-lite.json";
                 if (theme->loadTheme(presetPath)) {
                     config::set("windows", std::vector<matjson::Value>{});
                     config::set<bool>("menu.stackWindows", true);
@@ -436,7 +436,7 @@ $on_mod(Loaded) {
                     config::set<bool>("interface.pc-style-preset-initialized", true);
                     config::save();
                 } else {
-                    geode::log::error("Failed to load the Android PC View MegaOverlay preset");
+                    geode::log::error("Failed to load the Emerald Lite PC View preset");
                 }
             }
         }
