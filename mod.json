@@ -7,8 +7,8 @@
 		"ios": "2.2091"
 	},
 	"version": "v1.0.0",
-	"id": "mfkr0001.emerald-lite",
-	"name": "Emerald Lite",
+	"id": "Jade.Jade-lite",
+	"name": "Jade Lite",
 	"links": {
 		"homepage": "https://github.com/mfkr0001-cloud/Jade-Menu-Lite",
 		"source": "https://github.com/mfkr0001-cloud/Jade-Menu-Lite"
@@ -26,7 +26,7 @@
 		"interface"
 	],
 	"developers": [
-		"mfkr0001"
+		"Jade"
 	],
 	"description": "An independent emerald-themed Geometry Dash menu based on Eclipse Menu, with responsive mobile and desktop layouts.",
 	"early-load": true,
